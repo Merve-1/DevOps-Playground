@@ -16,6 +16,7 @@ Implementation of the course project
 6. [Deployment (S3 + CloudFront + DynamoDB + RDS + Application Load + ECR Repositories + ECS)](#6-frontend-deployment-s3--cloudfront)
 7. [API Gateway ()](#7-API-GateWay)
 8. [Backend & Frontend Integration ()](#8-Integration)
+
 ---
 
 ## 1. Setup
